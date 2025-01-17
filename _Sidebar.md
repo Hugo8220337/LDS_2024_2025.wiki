@@ -1,6 +1,6 @@
 [Leaflings Home](home)
 
-[1. Configuration management plan](Leaflings_Project_CMP)
+1. Configuration management plan
 
 - [1.1 Introduction](Introduction)
 
