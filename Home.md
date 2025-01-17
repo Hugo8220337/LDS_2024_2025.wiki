@@ -2,18 +2,19 @@
 
 
 
-[Configuration Management Plan](Leaflings_Project_CMP)
+1. Configuration management plan
 
-[Test Master Plan](Leaflings_Project_TMP)
+- [1.1 Introduction](Introduction)
 
-[Mockups](Mockups)
+- [1.2 Software Configuration Management](2.0_Software_Configuration_Management)
 
-[User Manual](User_Manual)
 
-[Diagrams](Diagrams)
+2. Test Master Plan
 
-[Requisites And Use Cases](Use_cases_and_Requisites)
+- [1.1 Introduction](TMP_Introduction)
 
-[General Retrospective](General_Retrospective)
+- [1.2 What to and what not to test](TMP_whatToTest)
 
-[Sources](Sources)
+- [1.3 Approach](Approach)
+
+- [1.4 item Pass/Fail Criteria](Test_Criteria)
