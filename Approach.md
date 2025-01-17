@@ -1,0 +1,1 @@
+- Group 10 will be following a code first approach, where the team will be purely developing from sunday to wednesday every week; On wednesday's each group member will be assigned a group peer, where each member will test the other's code.
